@@ -1,4 +1,4 @@
-A number of cultures have been added to the game:
+A number of Cultures have been added to the game:
 
 ## True Yankee
 	Religion: Protestant
@@ -7,7 +7,7 @@ A number of cultures have been added to the game:
 
 The true heirs to the American legacy, and the predominate force in New England.
  
-`Modified 'Yankee' culture, with Names being taken from works of fiction and their authors.`
+>Modified 'Yankee' culture, with Names being taken from works of fiction and their authors.
 
 ## Cultist
 	Religion: Esoteric Rite
@@ -33,6 +33,8 @@ The worshippers of Dagon, Lord of the Seas.
 ## Atlantean
 	Religion: Esoteric Rite
 	Heritage: Atlantean
-	Language: [Naacal](https://en.wikipedia.org/wiki/Naacal)
+	Language: Naacal
 
 The few scattered remnants of the Sorcerers of Atlantis.
+
+> Sources: [Naacal](https://en.wikipedia.org/wiki/Naacal)
