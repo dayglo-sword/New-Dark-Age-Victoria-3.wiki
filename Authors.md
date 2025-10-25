@@ -8,16 +8,30 @@ These are some of the Authors from the time period that act as inspiration for t
 [Lovecraft Fandom Wiki](https://lovecraft.fandom.com/wiki/Main_Page)
 
 ## Robert E Howard
+[World of Robert E Howard](https://reh.world/)
+
+[Gutenberg](https://www.gutenberg.org/ebooks/author/36031) - Stories
+
+[Conan Fandom Wiki](https://conan.fandom.com/wiki/Robert_E._Howard) - Bio
 
 ## Clark Aston Smith
 [The Eldritch Dark](http://www.eldritchdark.com/) - source for the stories
 
 ## Edgar Allen Poe
+[The Poe Museum](https://poemuseum.org/poes-complete-works)
 
 ## H G Wells
+[Library of Short Stories](https://www.libraryofshortstories.com/stories?author=hgwells)
 
-## Willian Hope Hodgson
+[Lit Archive](https://litarchive.online/authors/h-g-wells)
+
+[Gutenberg](https://www.gutenberg.org/ebooks/author/30)
+
+## William Hope Hodgson
+[Library of Short Stories](https://www.libraryofshortstories.com/author/williamhopehodgson)
 
 ## Arthur Conan Doyle
+[Library of Short Stories](https://www.libraryofshortstories.com/author/arthurconandoyle)
 
 ## Edward Bulwer-Lytton
+[Gutenberg](https://www.gutenberg.org/ebooks/author/761)
